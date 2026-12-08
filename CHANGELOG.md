@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2
+
+- Show the author name as Nunzio Langiulli in the manifest, license and README. Repository links keep the NunzioLangiulli account name.
+- No functional changes from 1.1.1.
+
 ## 1.1.1
 
 - Show the author as NunzioLangiulli, the GitHub account name, in the manifest, license and README.
