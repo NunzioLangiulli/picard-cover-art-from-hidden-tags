@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1
+
+- Show the author as NunzioLangiulli, the GitHub account name, in the manifest, license and README.
+- Add homepage and issue-tracker links to the manifest; remove completed publication steps from the contributing guide.
+- Artwork retrieval behavior is unchanged from 1.1.0.
+
 ## 1.1.0
 
 - Rename to Cover Art From Hidden Tags; preserve provider identifiers and plugin UUID.

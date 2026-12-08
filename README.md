@@ -1,6 +1,6 @@
 # Retrieve Cover Art From Hidden Tags for MusicBrainz Picard
 
-**Version:** 1.1.0 · **Author:** Borunzio · **Target:** MusicBrainz Picard 3.0.2
+**Version:** 1.1.1 · **Author:** NunzioLangiulli · **Target:** MusicBrainz Picard 3.0.2
 
 Retrieve Cover Art Archive images when Keep Only Tags hides the MusicBrainz release identifiers. The identifiers are restored only inside a private metadata copy used by the artwork providers, not in the album or file tags.
 
@@ -15,7 +15,7 @@ Retrieve Cover Art Archive images when Keep Only Tags hides the MusicBrainz rele
 
 ## Install or update
 
-In **Options > Plugins > Install Plugin**, choose **Local repository** and this repository folder, or use the repository URL once publicly hosted. Select the version tag **v1.1.0** when choosing a reference. Restart Picard after updating.
+In **Options > Plugins > Install Plugin**, choose **Local repository** and this repository folder, or use the repository URL `https://github.com/NunzioLangiulli/picard-cover-art-from-hidden-tags`. Select the version tag **v1.1.1** when choosing a reference. Restart Picard after updating.
 
 Keep the repository's `.git` directory when installing locally. This release retains the existing plugin UUID, so settings and plugin identity remain associated with the same plugin.
 
